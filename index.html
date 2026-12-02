@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wafiq Zakaria — Software Engineering @ SKKU</title>
+  <meta name="description" content="Wafiq Zakaria — final-year Software Engineering student at Sungkyunkwan University. ML, data tools, and embedded tinkering.">
+  <meta property="og:title" content="Wafiq Zakaria">
+  <meta property="og:description" content="Final-year Software Engineering student at Sungkyunkwan University. ML, data tools, and embedded tinkering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://coden880-ship-it.github.io/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%231f3a5f'/><text x='50' y='68' font-size='56' text-anchor='middle' fill='white' font-family='Georgia,serif'>W</text></svg>">
+  <style>
+    :root {
+      --bg: #fbfaf7;
+      --text: #1d1d1f;
+      --muted: #55585e;
+      --accent: #1f3a5f;
+      --line: #e3e1db;
+      --card: #ffffff;
+      --max: 760px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #15171a;
+        --text: #ececec;
+        --muted: #a8adb4;
+        --accent: #8fb3e0;
+        --line: #2c3036;
+        --card: #1c1f23;
+      }
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    header.site {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+    }
+    nav {
+      max-width: var(--max); margin: 0 auto; padding: 14px 20px;
+      display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center;
+    }
+    nav .brand { font-weight: 700; color: var(--text); text-decoration: none; margin-right: auto; }
+    nav a.link { color: var(--muted); text-decoration: none; font-size: 15px; }
+    nav a.link:hover { color: var(--accent); }
+
+    main { max-width: var(--max); margin: 0 auto; padding: 0 20px 64px; }
+    section { padding: 48px 0 8px; scroll-margin-top: 64px; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: 2.6rem; line-height: 1.15; margin: 0 0 8px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.6rem; margin: 0 0 20px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    h3 { font-size: 1.05rem; margin: 0 0 4px; }
+    .tagline { color: var(--muted); font-size: 1.1rem; margin: 0 0 24px; }
+    .hero { padding-top: 64px; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 16px 0 0; list-style: none; }
+    .chips li { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 3px 12px; font-size: 14px; color: var(--muted); }
+
+    .entry { margin-bottom: 24px; }
+    .meta { color: var(--muted); font-size: 15px; margin: 0; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; }
+    .card p { margin: 6px 0 10px; font-size: 15.5px; }
+    .card .chips { margin-top: 8px; }
+    .card .chips li { font-size: 12.5px; padding: 1px 10px; }
+
+    .interests { padding-left: 20px; }
+    .interests li { margin-bottom: 6px; }
+
+    .contact-list { list-style: none; padding: 0; }
+    .contact-list li { margin-bottom: 10px; }
+    .contact-list span { display: inline-block; min-width: 90px; color: var(--muted); }
+
+    footer { max-width: var(--max); margin: 0 auto; padding: 24px 20px 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+
+    @media (max-width: 520px) {
+      body { font-size: 16px; }
+      h1 { font-size: 2rem; }
+      .cards { grid-template-columns: 1fr; }
+      nav .brand { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <nav aria-label="Main">
+      <a class="brand" href="#top">Wafiq Zakaria</a>
+      <a class="link" href="#about">About</a>
+      <a class="link" href="#education">Education</a>
+      <a class="link" href="#projects">Projects</a>
+      <a class="link" href="#interests">Interests</a>
+      <a class="link" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="about" aria-labelledby="about-heading">
+      <h1 id="about-heading">Hi, I'm Wafiq.</h1>
+      <p class="tagline">Final-year Software Engineering student at Sungkyunkwan University, from Malaysia, based in Suwon.</p>
+      <p>I like building tools that turn messy real-world data into something people can act on. Most of my work sits where machine learning meets practical engineering: data pipelines, dashboards, anomaly detection, and the occasional piece of hardware on a breadboard.</p>
+      <p>Most recently I interned at onsemi Malaysia, where I built a Python-based reliability analysis system for semiconductor testing data.</p>
+      <ul class="chips" aria-label="Languages and tools">
+        <li>Python</li><li>C++</li><li>Java</li><li>Dart / Flutter</li><li>LabVIEW</li><li>Streamlit</li><li>scikit-learn</li><li>PyTorch</li>
+      </ul>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div class="entry">
+        <h3>Sungkyunkwan University (SKKU)</h3>
+        <p class="meta">B.S. in Software Engineering · Suwon, South Korea · Final year</p>
+        <p>Coursework includes machine learning, software engineering, linear algebra, control systems, and engineering economics.</p>
+      </div>
+      <div class="entry">
+        <h3>Industry Internship: onsemi Malaysia</h3>
+        <p class="meta">Software / data engineering intern</p>
+        <p>Built internal tooling for semiconductor reliability analysis (see Projects).</p>
+      </div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Semiconductor Reliability Analysis System</h3>
+          <p>An internal analysis platform built during my onsemi internship. It parses output from multiple test instruments, links chamber and device data, flags anomalies with Isolation Forest, groups failure patterns with Ward clustering, and produces yield reports through a Streamlit dashboard. It also connects to the existing LabVIEW test software through a Python bridge.</p>
+          <ul class="chips"><li>Python</li><li>Streamlit</li><li>scikit-learn</li><li>LabVIEW</li></ul>
+        </article>
+        <article class="card">
+          <h3>DIY E-Paper Reader</h3>
+          <p>A homemade e-reader built on an ESP32 (NodeMCU) driving a Waveshare e-paper display, kept breadboard-friendly so it's easy to modify.</p>
+          <ul class="chips"><li>C++</li><li>Arduino</li><li>ESP32</li><li>Embedded</li></ul>
+        </article>
+        <article class="card">
+          <h3>Machine Learning Projects</h3>
+          <p>BERT-based sentiment classification, skin lesion detection from images, a DQN agent for CartPole, and VAE/GAN generative models.</p>
+          <ul class="chips"><li>Python</li><li>PyTorch</li><li>NLP</li><li>Computer Vision</li><li>RL</li></ul>
+        </article>
+        <article class="card">
+          <h3>Cultural App</h3>
+          <p>A cross-platform mobile app built with Flutter for exploring cultural content.</p>
+          <ul class="chips"><li>Dart</li><li>Flutter</li><li>Mobile</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="interests" aria-labelledby="interests-heading">
+      <h2 id="interests-heading">Interests</h2>
+      <ul class="interests">
+        <li><strong>Vintage technology:</strong> I collect Sony Walkmans and Casio watches, and sometimes write about them.</li>
+        <li><strong>Writing:</strong> creative writing, short fiction, and reflective essays on my Substack.</li>
+        <li><strong>Music:</strong> singing R&amp;B.</li>
+        <li><strong>Startups:</strong> exploring product ideas and the Southeast Asian startup scene.</li>
+      </ul>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>The best way to reach me is by email.</p>
+      <ul class="contact-list">
+        <li><span>Email</span> <a href="mailto:YOUR_EMAIL_HERE">YOUR_EMAIL_HERE</a></li>
+        <li><span>GitHub</span> <a href="https://github.com/coden880-ship-it">github.com/coden880-ship-it</a></li>
+        <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_HERE">linkedin.com/in/YOUR_LINKEDIN_HERE</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Wafiq Zakaria · Built with plain HTML &amp; CSS · Hosted on GitHub Pages</p>
+  </footer>
+</body>
+</html>
