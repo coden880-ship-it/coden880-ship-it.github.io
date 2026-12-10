@@ -51,6 +51,7 @@
       display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center;
     }
     nav .brand { font-weight: 700; color: var(--text); text-decoration: none; margin-right: auto; }
+    nav .links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
     nav a.link { color: var(--muted); text-decoration: none; font-size: 15px; }
     nav a.link:hover { color: var(--accent); }
 
@@ -88,6 +89,11 @@
       h1 { font-size: 2rem; }
       .cards { grid-template-columns: 1fr; }
       nav .brand { width: 100%; }
+      /* Keep the links on one scrollable row so the sticky header stays short */
+      nav { flex-wrap: wrap; padding: 10px 16px 8px; row-gap: 4px; }
+      nav .links { display: flex; flex-wrap: nowrap; gap: 12px; overflow-x: auto; white-space: nowrap; width: 100%; padding-bottom: 2px; }
+      nav a.link { font-size: 14px; }
+      section { scroll-margin-top: 88px; }
     }
   </style>
 </head>
@@ -95,11 +101,13 @@
   <header class="site">
     <nav aria-label="Main">
       <a class="brand" href="#top">Wafiq Zakaria</a>
-      <a class="link" href="#about">About</a>
-      <a class="link" href="#education">Education</a>
-      <a class="link" href="#projects">Projects</a>
-      <a class="link" href="#interests">Interests</a>
-      <a class="link" href="#contact">Contact</a>
+      <div class="links">
+        <a class="link" href="#about">About</a>
+        <a class="link" href="#education">Education</a>
+        <a class="link" href="#projects">Projects</a>
+        <a class="link" href="#interests">Interests</a>
+        <a class="link" href="#contact">Contact</a>
+      </div>
     </nav>
   </header>
 
